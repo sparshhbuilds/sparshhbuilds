@@ -115,7 +115,7 @@
 </tr>
 </table>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=sparshhbuilds&theme=github-dark&hide_border=true" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sparshhbuilds&theme=react-dark&hide_border=true" />
 
 ---
 
